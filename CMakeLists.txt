@@ -1,6 +1,6 @@
 ﻿# CMakeList.txt: file di progetto CMake di primo livello. Eseguire la configurazione globale
 # e includere qui i sottoprogetti.
-#
+
 cmake_minimum_required (VERSION 3.10)
 
 # Abilita Ricaricamento rapido per i compilatori MSVC, se supportato.
@@ -10,6 +10,10 @@ if (POLICY CMP0141)
 endif()
 
 project ("tasktui")
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
 # Includere i sottoprogetti.
 add_subdirectory ("tasktui")

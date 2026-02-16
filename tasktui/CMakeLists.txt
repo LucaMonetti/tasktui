@@ -1,8 +1,8 @@
 ﻿# CMakeList.txt: progetto CMake per tasktui. Includere l'origine e definire
 # qui la logica specifica del progetto.
 #
-file(GLOB FILE_HEADERS "${CMAKE_SOURCE_DIR}/tasktui/include/*.hpp" "${CMAKE_SOURCE_DIR}/tasktui/include/**/*.hpp")
-file(GLOB FILE_SOURCES "${CMAKE_SOURCE_DIR}/tasktui/src/*.cpp" "${CMAKE_SOURCE_DIR}/tasktui/src/**/*.cpp")
+file(GLOB_RECURSE FILE_HEADERS "${CMAKE_SOURCE_DIR}/tasktui/include/*.hpp")
+file(GLOB_RECURSE FILE_SOURCES "${CMAKE_SOURCE_DIR}/tasktui/src/*.cpp")
 
 message(STATUS "Main executable:")
 message(STATUS "CMakeSourceDir: ${CMAKE_SOURCE_DIR}")
