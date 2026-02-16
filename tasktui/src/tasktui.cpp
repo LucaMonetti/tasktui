@@ -1,7 +1,8 @@
 ﻿// tasktui.cpp: definisce il punto di ingresso dell'applicazione.
 //
 
-#include "tasktui.h"
+#include <tasktui/tasktui.hpp>
+
 
 using namespace std;
 
